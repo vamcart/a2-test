@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>Добавить лид</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<h1>Новый лид</h1>
+<form id="leadForm">
+ <label>Имя клиента:<br><input type="text" id="name" required></label><br>
+ <label>Телефон:<br><input type="tel" id="phone" required></label><br>
+ <fieldset>
+  <legend>Источник лида</legend>
+  <label><input type="radio" name="source" value="Холодный" checked> Холодный</label>
+  <label><input type="radio" name="source" value="Тёплый"> Тёплый</label>
+ </fieldset>
+ <fieldset>
+  <legend>Ответственный</legend>
+  <label><input type="radio" name="owner" value="Лидоруб" checked> Лидоруб</label>
+  <label><input type="radio" name="owner" value="МОП"> МОП</label>
+ </fieldset>
+ <label>Этап сделки:<br>
+  <select id="stage">
+   <option value="Новый лид">Новый лид</option>
+   <option value="Квалифицирован">Квалифицирован</option>
+   <option value="Назначена консультация">Назначена консультация</option>
+   <option value="Отказ">Отказ</option>
+  </select></label><br>
+ <label><input type="checkbox" id="requestQuote"> Запрошено ТЗ</label><br>
+ <div class="error" id="formError"></div>
+ <button type="submit">Сохранить</button>
+</form>
+<h2>Сохранённые лиды</h2>
+<div id="leadsContainer"></div>
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,5 @@
+body{font-family:sans-serif;margin:20px}
+form label{display:block;margin-bottom:8px}
+.error{color:red;margin-top:10px}
+#leadsContainer{margin-top:20px}
+.lead-card{border:1px solid #ccc;padding:10px;margin-bottom:10px;border-radius:4px}
